@@ -18,6 +18,17 @@ ACTION:DISPLAY
 DESCRIPTION:红利国企ETF国泰(510720) 分红除息
 TRIGGER:-P3D
 END:VALARM
+DTSTART;VALUE=DATE:20270112
+DESCRIPTION:股票: 红利国企ETF国泰(510720)\n每份派0.0031元\n除权除息影响:\n  每份派现 0.0031元 → 除息后净值约下调0.0031元\n进度: 预计\n除权除息日: 2027-01-12
+SUMMARY:红利国企ETF国泰(510720) 分红除息
+UID:510720-2027-01-12@astock-dividend
+END:VEVENT
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:红利国企ETF国泰(510720) 分红除息
+TRIGGER:-P3D
+END:VALARM
 DTSTART;VALUE=DATE:20271108
 DESCRIPTION:股票: 红利国企ETF国泰(510720)\n每份派0.0031元\n除权除息影响:\n  每份派现 0.0031元 → 除息后净值约下调0.0031元\n进度: 预计\n除权除息日: 2027-11-08
 SUMMARY:红利国企ETF国泰(510720) 分红除息
@@ -59,6 +70,17 @@ END:VEVENT
 BEGIN:VEVENT
 BEGIN:VALARM
 ACTION:DISPLAY
+DESCRIPTION:汇川技术(300124) 分红股权登记
+TRIGGER:-P3D
+END:VALARM
+DTSTART;VALUE=DATE:20261208
+DESCRIPTION:股票: 汇川技术(300124)\n每10股派2.6元（每股派0.260元）\n除权除息影响:\n  每股派现 0.260元 → 除息后股价约下调0.26元\n进度: 实施\n股权登记日: 2026-12-08\n除权除息日: 2026-12-09\n\nLLM分析报告: https://toontong.github.io/stock-dividend-calendar/analysis.html#stock-300124
+SUMMARY:汇川技术(300124) 分红股权登记
+UID:300124-2026-12-08@astock-dividend
+END:VEVENT
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
 DESCRIPTION:红利国企ETF国泰(510720) 分红除息
 TRIGGER:-P3D
 END:VALARM
@@ -70,6 +92,17 @@ END:VEVENT
 BEGIN:VEVENT
 BEGIN:VALARM
 ACTION:DISPLAY
+DESCRIPTION:淮北矿业(600985) 分红股权登记
+TRIGGER:-P3D
+END:VALARM
+DTSTART;VALUE=DATE:20261208
+DESCRIPTION:股票: 淮北矿业(600985)\n每10股派1.0元（每股派0.100元）\n除权除息影响:\n  每股派现 0.100元 → 除息后股价约下调0.10元\n进度: 实施\n股权登记日: 2026-12-08\n除权除息日: 2026-12-09\n\n⚠ LLM分析异常: [分析失败: HTTPSConnectionPool(host='api.deepseek.com'\, port=443): Read timed out.]
+SUMMARY:淮北矿业(600985) 分红股权登记
+UID:600985-2026-12-08@astock-dividend
+END:VEVENT
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
 DESCRIPTION:红利国企ETF国泰(510720) 分红除息
 TRIGGER:-P3D
 END:VALARM
@@ -77,17 +110,6 @@ DTSTART;VALUE=DATE:20270810
 DESCRIPTION:股票: 红利国企ETF国泰(510720)\n每份派0.0031元\n除权除息影响:\n  每份派现 0.0031元 → 除息后净值约下调0.0031元\n进度: 预计\n除权除息日: 2027-08-10
 SUMMARY:红利国企ETF国泰(510720) 分红除息
 UID:510720-2027-08-10@astock-dividend
-END:VEVENT
-BEGIN:VEVENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:美的集团(000333) 分红股权登记
-TRIGGER:-P3D
-END:VALARM
-DTSTART;VALUE=DATE:20261127
-DESCRIPTION:股票: 美的集团(000333)\n每10股派5.0元（每股派0.500元）\n除权除息影响:\n  每股派现 0.500元 → 除息后股价约下调0.50元\n进度: 实施\n股权登记日: 2026-11-27\n除权除息日: 2026-11-30\n\nLLM分析报告: https://toontong.github.io/stock-dividend-calendar/analysis.html#stock-000333
-SUMMARY:美的集团(000333) 分红股权登记
-UID:000333-2026-11-27@astock-dividend
 END:VEVENT
 BEGIN:VEVENT
 BEGIN:VALARM
@@ -158,12 +180,23 @@ END:VEVENT
 BEGIN:VEVENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:红利国企ETF国泰(510720) 分红除息
+DESCRIPTION:新华保险(601336) 分红股权登记
 TRIGGER:-P3D
 END:VALARM
-DTSTART;VALUE=DATE:20270112
-DESCRIPTION:股票: 红利国企ETF国泰(510720)\n每份派0.0031元\n除权除息影响:\n  每份派现 0.0031元 → 除息后净值约下调0.0031元\n进度: 预计\n除权除息日: 2027-01-12
-SUMMARY:红利国企ETF国泰(510720) 分红除息
-UID:510720-2027-01-12@astock-dividend
+DTSTART;VALUE=DATE:20261209
+DESCRIPTION:股票: 新华保险(601336)\n每10股派7.3元（每股派0.730元）\n除权除息影响:\n  每股派现 0.730元 → 除息后股价约下调0.73元\n进度: 实施\n股权登记日: 2026-12-09\n除权除息日: 2026-12-10\n\nLLM分析报告: https://toontong.github.io/stock-dividend-calendar/analysis.html#stock-601336
+SUMMARY:新华保险(601336) 分红股权登记
+UID:601336-2026-12-09@astock-dividend
+END:VEVENT
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:宁沪高速(600377) 分红股权登记
+TRIGGER:-P3D
+END:VALARM
+DTSTART;VALUE=DATE:20261204
+DESCRIPTION:股票: 宁沪高速(600377)\n每10股派2.5元（每股派0.250元）\n除权除息影响:\n  每股派现 0.250元 → 除息后股价约下调0.25元\n进度: 实施\n股权登记日: 2026-12-04\n除权除息日: 2026-12-07\n\nLLM分析报告: https://toontong.github.io/stock-dividend-calendar/analysis.html#stock-600377
+SUMMARY:宁沪高速(600377) 分红股权登记
+UID:600377-2026-12-04@astock-dividend
 END:VEVENT
 END:VCALENDAR
