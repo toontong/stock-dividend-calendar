@@ -96,7 +96,7 @@ DESCRIPTION:淮北矿业(600985) 分红股权登记
 TRIGGER:-P3D
 END:VALARM
 DTSTART;VALUE=DATE:20261208
-DESCRIPTION:股票: 淮北矿业(600985)\n每10股派1.0元（每股派0.100元）\n除权除息影响:\n  每股派现 0.100元 → 除息后股价约下调0.10元\n进度: 实施\n股权登记日: 2026-12-08\n除权除息日: 2026-12-09\n\n⚠ LLM分析异常: [分析失败: HTTPSConnectionPool(host='api.deepseek.com'\, port=443): Read timed out.]
+DESCRIPTION:股票: 淮北矿业(600985)\n每10股派1.0元（每股派0.100元）\n除权除息影响:\n  每股派现 0.100元 → 除息后股价约下调0.10元\n进度: 实施\n股权登记日: 2026-12-08\n除权除息日: 2026-12-09\n\nLLM分析报告: https://toontong.github.io/stock-dividend-calendar/analysis.html#stock-600985
 SUMMARY:淮北矿业(600985) 分红股权登记
 UID:600985-2026-12-08@astock-dividend
 END:VEVENT
