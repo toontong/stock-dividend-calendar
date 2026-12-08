@@ -1,10 +1,10 @@
 {
-  "600377-2026-12-04@astock-dividend": "9bbf293476030eeb",
   "600985-2026-12-08@astock-dividend": "1b20abf0408b0cfe",
   "300124-2026-12-08@astock-dividend": "a8e99d262eb167c2",
   "601336-2026-12-09@astock-dividend": "a9f04916963d407c",
   "601988-2026-12-10@astock-dividend": "3cd33a6d1afb1087",
   "601328-2026-12-10@astock-dividend": "31734d66a132ecb4",
+  "601939-2026-12-11@astock-dividend": "65930e5687162c69",
   "510720-2026-12-13@astock-dividend": "6dddcca2d573299d",
   "510880-2026-12-29@astock-dividend": "cda9a57af8328b7d",
   "510720-2027-01-12@astock-dividend": "5064cb2e7842bd30",
@@ -18,5 +18,6 @@
   "510720-2027-09-09@astock-dividend": "90e70744f44c6c67",
   "510720-2027-10-09@astock-dividend": "923898bf3f50ce0d",
   "510720-2027-11-08@astock-dividend": "7bc47206e7977898",
-  "510880-2027-12-06@astock-dividend": "d603a8b43b3e237c"
+  "510880-2027-12-06@astock-dividend": "d603a8b43b3e237c",
+  "510720-2027-12-08@astock-dividend": "17629375840df9de"
 }

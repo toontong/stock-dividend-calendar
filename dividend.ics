@@ -70,13 +70,13 @@ END:VEVENT
 BEGIN:VEVENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:宁沪高速(600377) 分红股权登记
+DESCRIPTION:建设银行(601939) 分红股权登记
 TRIGGER:-P3D
 END:VALARM
-DTSTART;VALUE=DATE:20261204
-DESCRIPTION:股票: 宁沪高速(600377)\n每10股派2.5元（每股派0.250元）\n除权除息影响:\n  每股派现 0.250元 → 除息后股价约下调0.25元\n进度: 实施\n股权登记日: 2026-12-04\n除权除息日: 2026-12-07\n\nLLM分析报告: https://toontong.github.io/stock-dividend-calendar/analysis.html#stock-600377
-SUMMARY:宁沪高速(600377) 分红股权登记
-UID:600377-2026-12-04@astock-dividend
+DTSTART;VALUE=DATE:20261211
+DESCRIPTION:股票: 建设银行(601939)\n每10股派2.01元（每股派0.201元）\n除权除息影响:\n  每股派现 0.201元 → 除息后股价约下调0.20元\n进度: 实施\n股权登记日: 2026-12-11\n除权除息日: 2026-12-14\n\nLLM分析报告: https://toontong.github.io/stock-dividend-calendar/analysis.html#stock-601939
+SUMMARY:建设银行(601939) 分红股权登记
+UID:601939-2026-12-11@astock-dividend
 END:VEVENT
 BEGIN:VEVENT
 BEGIN:VALARM
@@ -110,6 +110,17 @@ DTSTART;VALUE=DATE:20270711
 DESCRIPTION:股票: 红利国企ETF国泰(510720)\n每份派0.0031元\n除权除息影响:\n  每份派现 0.0031元 → 除息后净值约下调0.0031元\n进度: 预计\n除权除息日: 2027-07-11
 SUMMARY:红利国企ETF国泰(510720) 分红除息
 UID:510720-2027-07-11@astock-dividend
+END:VEVENT
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:红利国企ETF国泰(510720) 分红除息
+TRIGGER:-P3D
+END:VALARM
+DTSTART;VALUE=DATE:20271208
+DESCRIPTION:股票: 红利国企ETF国泰(510720)\n每份派0.0031元\n除权除息影响:\n  每份派现 0.0031元 → 除息后净值约下调0.0031元\n进度: 预计\n除权除息日: 2027-12-08
+SUMMARY:红利国企ETF国泰(510720) 分红除息
+UID:510720-2027-12-08@astock-dividend
 END:VEVENT
 BEGIN:VEVENT
 BEGIN:VALARM
