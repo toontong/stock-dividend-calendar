@@ -48,17 +48,6 @@ END:VEVENT
 BEGIN:VEVENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:新华保险(601336) 分红股权登记
-TRIGGER:-P3D
-END:VALARM
-DTSTART;VALUE=DATE:20261209
-DESCRIPTION:股票: 新华保险(601336)\n每10股派7.3元（每股派0.730元）\n除权除息影响:\n  每股派现 0.730元 → 除息后股价约下调0.73元\n进度: 实施\n股权登记日: 2026-12-09\n除权除息日: 2026-12-10\n\nLLM分析报告: https://toontong.github.io/stock-dividend-calendar/analysis.html#stock-601336
-SUMMARY:新华保险(601336) 分红股权登记
-UID:601336-2026-12-09@astock-dividend
-END:VEVENT
-BEGIN:VEVENT
-BEGIN:VALARM
-ACTION:DISPLAY
 DESCRIPTION:红利ETF华泰柏瑞(510880) 分红除息
 TRIGGER:-P3D
 END:VALARM
