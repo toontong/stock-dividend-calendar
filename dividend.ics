@@ -59,17 +59,6 @@ END:VEVENT
 BEGIN:VEVENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:伊利股份(600887) 分红股权登记
-TRIGGER:-P3D
-END:VALARM
-DTSTART;VALUE=DATE:20261215
-DESCRIPTION:股票: 伊利股份(600887)\n每10股派4.2元（每股派0.420元）\n除权除息影响:\n  每股派现 0.420元 → 除息后股价约下调0.42元\n进度: 实施\n股权登记日: 2026-12-15\n除权除息日: 2026-12-16\n\nLLM分析报告: https://toontong.github.io/stock-dividend-calendar/analysis.html#stock-600887
-SUMMARY:伊利股份(600887) 分红股权登记
-UID:600887-2026-12-15@astock-dividend
-END:VEVENT
-BEGIN:VEVENT
-BEGIN:VALARM
-ACTION:DISPLAY
 DESCRIPTION:红利国企ETF国泰(510720) 分红除息
 TRIGGER:-P3D
 END:VALARM
@@ -143,6 +132,17 @@ DTSTART;VALUE=DATE:20270514
 DESCRIPTION:股票: 红利国企ETF国泰(510720)\n每份派0.0031元\n除权除息影响:\n  每份派现 0.0031元 → 除息后净值约下调0.0031元\n进度: 预计\n除权除息日: 2027-05-14
 SUMMARY:红利国企ETF国泰(510720) 分红除息
 UID:510720-2027-05-14@astock-dividend
+END:VEVENT
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:立讯精密(002475) 分红股权登记
+TRIGGER:-P3D
+END:VALARM
+DTSTART;VALUE=DATE:20261222
+DESCRIPTION:股票: 立讯精密(002475)\n每10股派0.600549元（每股派0.060元）\n除权除息影响:\n  每股派现 0.060元 → 除息后股价约下调0.06元\n进度: 实施\n股权登记日: 2026-12-22\n除权除息日: 2026-12-23\n\nLLM分析报告: https://toontong.github.io/stock-dividend-calendar/analysis.html#stock-002475
+SUMMARY:立讯精密(002475) 分红股权登记
+UID:002475-2026-12-22@astock-dividend
 END:VEVENT
 BEGIN:VEVENT
 BEGIN:VALARM
