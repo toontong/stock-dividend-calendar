@@ -147,17 +147,6 @@ END:VEVENT
 BEGIN:VEVENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:立讯精密(002475) 分红股权登记
-TRIGGER:-P3D
-END:VALARM
-DTSTART;VALUE=DATE:20261222
-DESCRIPTION:股票: 立讯精密(002475)\n每10股派0.600549元（每股派0.060元）\n除权除息影响:\n  每股派现 0.060元 → 除息后股价约下调0.06元\n进度: 实施\n股权登记日: 2026-12-22\n除权除息日: 2026-12-23\n\nLLM分析报告: https://toontong.github.io/stock-dividend-calendar/analysis.html#stock-002475
-SUMMARY:立讯精密(002475) 分红股权登记
-UID:002475-2026-12-22@astock-dividend
-END:VEVENT
-BEGIN:VEVENT
-BEGIN:VALARM
-ACTION:DISPLAY
 DESCRIPTION:红利国企ETF国泰(510720) 分红除息
 TRIGGER:-P3D
 END:VALARM
