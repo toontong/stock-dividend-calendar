@@ -70,17 +70,6 @@ END:VEVENT
 BEGIN:VEVENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:古井贡酒(000596) 分红股权登记
-TRIGGER:-P3D
-END:VALARM
-DTSTART;VALUE=DATE:20261225
-DESCRIPTION:股票: 古井贡酒(000596)\n每10股派10.0元（每股派1.000元）\n除权除息影响:\n  每股派现 1.000元 → 除息后股价约下调1.00元\n进度: 实施\n股权登记日: 2026-12-25\n除权除息日: 2026-12-28\n\nLLM分析报告: https://toontong.github.io/stock-dividend-calendar/analysis.html#stock-000596
-SUMMARY:古井贡酒(000596) 分红股权登记
-UID:000596-2026-12-25@astock-dividend
-END:VEVENT
-BEGIN:VEVENT
-BEGIN:VALARM
-ACTION:DISPLAY
 DESCRIPTION:红利国企ETF国泰(510720) 分红除息
 TRIGGER:-P3D
 END:VALARM
@@ -132,6 +121,17 @@ DTSTART;VALUE=DATE:20270514
 DESCRIPTION:股票: 红利国企ETF国泰(510720)\n每份派0.0031元\n除权除息影响:\n  每份派现 0.0031元 → 除息后净值约下调0.0031元\n进度: 预计\n除权除息日: 2027-05-14
 SUMMARY:红利国企ETF国泰(510720) 分红除息
 UID:510720-2027-05-14@astock-dividend
+END:VEVENT
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:招商银行(600036) 分红股权登记
+TRIGGER:-P3D
+END:VALARM
+DTSTART;VALUE=DATE:20270104
+DESCRIPTION:股票: 招商银行(600036)\n每10股派10.43元（每股派1.043元）\n除权除息影响:\n  每股派现 1.043元 → 除息后股价约下调1.04元\n进度: 实施\n股权登记日: 2027-01-04\n除权除息日: 2027-01-05\n\nLLM分析报告: https://toontong.github.io/stock-dividend-calendar/analysis.html#stock-600036
+SUMMARY:招商银行(600036) 分红股权登记
+UID:600036-2027-01-04@astock-dividend
 END:VEVENT
 BEGIN:VEVENT
 BEGIN:VALARM
